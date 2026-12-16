@@ -1,0 +1,305 @@
+{
+    "version": "3.1.0-UAS-FDSS",
+    "institution": "Universitas Lembah Dempo",
+    "last_updated": "2026-12-16 11:43:31",
+    "bobot_khusus": {
+        "aktif_dtsen": 100,
+        "no_kip": 100,
+        "no_kks": 100,
+        "desil": {
+            "1": 150,
+            "2": 100,
+            "3": 70,
+            "4": 30
+        }
+    },
+    "bobot_prioritas_umum": {
+        "P1": 30,
+        "P2": 25,
+        "P3": 20,
+        "P4": 15,
+        "P5": 10,
+        "P6": 5
+    },
+    "bobot_kriteria": {
+        "pekerjaan_ayah": 1.0,
+        "pekerjaan_ibu": 1.0,
+        "penghasilan_ayah": 1.0,
+        "penghasilan_ibu": 1.0,
+        "kepemilikan_rumah": 1.0,
+        "sumber_listrik": 1.0,
+        "luas_tanah": 1.0,
+        "luas_bangunan": 1.0,
+        "sumber_air": 1.0,
+        "mck": 1.0,
+        "prestasi_siswa": 1.0,
+        "jumlah_tanggungan": 1.0,
+        "jarak_pusat_kota": 1.0
+    },
+    "kriteria_jarak_kota": {
+        "nama": "Jarak Pusat Kota (KM)",
+        "satuan": "KM",
+        "rentang_simulasi_km": [
+            1.0,
+            60.0
+        ],
+        "catatan_batas_desimal": "Partisi kontinu [0, inf): <5.0 (P5), [5.0, 10.0] (P4), (10.0, 20.0] (P3), (20.0, 30.0] (P2), >30.0 (P1) tanpa celah nilai desimal.",
+        "aturan_interval": [
+            {
+                "label": "> 30 km",
+                "min_exclusive": 30.0,
+                "max_inclusive": null,
+                "prioritas": "P1"
+            },
+            {
+                "label": "21 - 30 km",
+                "min_exclusive": 20.0,
+                "max_inclusive": 30.0,
+                "prioritas": "P2"
+            },
+            {
+                "label": "11 - 20 km",
+                "min_exclusive": 10.0,
+                "max_inclusive": 20.0,
+                "prioritas": "P3"
+            },
+            {
+                "label": "5 - 10 km",
+                "min_inclusive": 5.0,
+                "max_inclusive": 10.0,
+                "prioritas": "P4"
+            },
+            {
+                "label": "< 5 km",
+                "min_inclusive": 0.0,
+                "max_exclusive": 5.0,
+                "prioritas": "P5"
+            }
+        ]
+    },
+    "kriteria_schema": {
+        "aktif_dtsen": {
+            "jenis": "khusus",
+            "dimensi": "C1",
+            "min_val": 0
+        },
+        "desil_dtsen": {
+            "jenis": "desil",
+            "dimensi": "C1",
+            "min_val": 0
+        },
+        "no_kip": {
+            "jenis": "khusus",
+            "dimensi": "C1",
+            "min_val": 0
+        },
+        "no_kks": {
+            "jenis": "khusus",
+            "dimensi": "C1",
+            "min_val": 0
+        },
+        "pekerjaan_ayah": {
+            "jenis": "umum",
+            "dimensi": "C2",
+            "min_level": "P6",
+            "max_level": "P1"
+        },
+        "pekerjaan_ibu": {
+            "jenis": "umum",
+            "dimensi": "C2",
+            "min_level": "P6",
+            "max_level": "P1"
+        },
+        "penghasilan_ayah": {
+            "jenis": "umum",
+            "dimensi": "C2",
+            "min_level": "P5",
+            "max_level": "P1"
+        },
+        "penghasilan_ibu": {
+            "jenis": "umum",
+            "dimensi": "C2",
+            "min_level": "P5",
+            "max_level": "P1"
+        },
+        "kepemilikan_rumah": {
+            "jenis": "umum",
+            "dimensi": "C3",
+            "min_level": "P4",
+            "max_level": "P1"
+        },
+        "sumber_listrik": {
+            "jenis": "umum",
+            "dimensi": "C3",
+            "min_level": "P4",
+            "max_level": "P1"
+        },
+        "luas_tanah": {
+            "jenis": "umum",
+            "dimensi": "C3",
+            "min_level": "P5",
+            "max_level": "P1"
+        },
+        "luas_bangunan": {
+            "jenis": "umum",
+            "dimensi": "C3",
+            "min_level": "P5",
+            "max_level": "P1"
+        },
+        "sumber_air": {
+            "jenis": "umum",
+            "dimensi": "C3",
+            "min_level": "P4",
+            "max_level": "P1"
+        },
+        "mck": {
+            "jenis": "umum",
+            "dimensi": "C3",
+            "min_level": "P3",
+            "max_level": "P1"
+        },
+        "jumlah_tanggungan": {
+            "jenis": "umum",
+            "dimensi": "C4",
+            "min_level": "P6",
+            "max_level": "P1"
+        },
+        "prestasi_siswa": {
+            "jenis": "umum",
+            "dimensi": "C4",
+            "min_level": "P5",
+            "max_level": "P1"
+        },
+        "jarak_pusat_kota": {
+            "jenis": "umum",
+            "dimensi": "C4",
+            "min_level": "P5",
+            "max_level": "P1"
+        }
+    },
+    "dimensi_fuzzy": {
+        "C1": {
+            "nama": "Administrasi & Desil DTSEN",
+            "kriteria": [
+                "aktif_dtsen",
+                "desil_dtsen",
+                "no_kip",
+                "no_kks"
+            ]
+        },
+        "C2": {
+            "nama": "Kerentanan Ekonomi Orang Tua",
+            "kriteria": [
+                "pekerjaan_ayah",
+                "pekerjaan_ibu",
+                "penghasilan_ayah",
+                "penghasilan_ibu"
+            ]
+        },
+        "C3": {
+            "nama": "Kondisi Fisik Hunian & Sanitasi",
+            "kriteria": [
+                "kepemilikan_rumah",
+                "sumber_listrik",
+                "luas_tanah",
+                "luas_bangunan",
+                "sumber_air",
+                "mck"
+            ]
+        },
+        "C4": {
+            "nama": "Beban Tanggungan, Prestasi & Jarak Wilayah",
+            "kriteria": [
+                "jumlah_tanggungan",
+                "prestasi_siswa",
+                "jarak_pusat_kota"
+            ]
+        }
+    },
+    "fuzzy_mf_params": {
+        "universe_input": [
+            0.0,
+            100.0,
+            1.0
+        ],
+        "input_terms": {
+            "Rendah": {
+                "type": "trapmf",
+                "params": [
+                    0.0,
+                    0.0,
+                    15.0,
+                    45.0
+                ]
+            },
+            "Sedang": {
+                "type": "trimf",
+                "params": [
+                    20.0,
+                    50.0,
+                    80.0
+                ]
+            },
+            "Tinggi": {
+                "type": "trapmf",
+                "params": [
+                    55.0,
+                    85.0,
+                    100.0,
+                    100.0
+                ]
+            }
+        },
+        "term_levels": {
+            "Rendah": 0.0,
+            "Sedang": 0.5,
+            "Tinggi": 1.0
+        },
+        "universe_output": [
+            0.0,
+            1.0,
+            0.005
+        ],
+        "output_terms": {
+            "KURANG LAYAK": {
+                "type": "trapmf",
+                "params": [
+                    0.0,
+                    0.0,
+                    0.25,
+                    0.42
+                ]
+            },
+            "DIPERTIMBANGKAN": {
+                "type": "trimf",
+                "params": [
+                    0.35,
+                    0.48,
+                    0.6
+                ]
+            },
+            "LAYAK": {
+                "type": "trimf",
+                "params": [
+                    0.52,
+                    0.67,
+                    0.8
+                ]
+            },
+            "SANGAT LAYAK": {
+                "type": "trapmf",
+                "params": [
+                    0.72,
+                    0.85,
+                    1.0,
+                    1.0
+                ]
+            }
+        }
+    },
+    "fuzzy_membership": {
+        "sangat_layak_min": 0.75,
+        "layak_min": 0.55,
+        "dipertimbangkan_min": 0.4
+    }
+}
