@@ -5,7 +5,7 @@
 
 Aplikasi Sistem Pendukung Keputusan (SPK) seleksi penerima bantuan pendidikan **KIP-Kuliah** pada **Universitas Lembah Dempo** berbasis **Fuzzy Decision Support System (FDSS)** Mamdani 4-Dimensi, basis data **SQLite WAL**, dan antarmuka web **Streamlit Multi-Portal**.
 
-- **Tautan Aplikasi Streamlit Cloud (Placeholder):** `[https://uas-junizar-spk-fdss-kip-uniled.streamlit.app/](https://uas-junizar-spk-fdss-kip-uniled.streamlit.app/)`
+- **Tautan Aplikasi Streamlit Cloud (Placeholder):** [https://uas-junizar-spk-fdss-kip-uniled.streamlit.app/](https://uas-junizar-spk-fdss-kip-uniled.streamlit.app/)
 - **Pengembang:** `2431054` — **Muhammad Junizar** (Program Studi S1 Sistem Informasi — Mata Kuliah SPK MPP215205)
 
 ---
