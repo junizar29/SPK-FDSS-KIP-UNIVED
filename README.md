@@ -80,8 +80,8 @@ SPK-FDSS-KIP-UNIVED/
 3. **Konfigurasi Secrets / PIN Peran:**
    Salin `.streamlit/secrets.toml.example` menjadi `.streamlit/secrets.toml` dan isi `PIN_ADMIN`, `PIN_OPERATOR`, serta `PIN_PENDAFTAR_DEFAULT`, atau atur melalui variabel lingkungan:
    ```powershell
-   $env:PIN_ADMIN="PIN_ADMIN_ANDA"
-   $env:PIN_OPERATOR="PIN_OPERATOR_ANDA"
+   $env:PIN_ADMIN="admin132"
+   $env:PIN_OPERATOR="uas_spk"
    ```
 4. **Jalankan Aplikasi Web Streamlit:**
    ```bash
